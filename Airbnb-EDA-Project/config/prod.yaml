@@ -1,0 +1,4 @@
+
+data_path: "/prod/data/listings.csv"
+output_path: "/prod/output/"
+log_level: "ERROR"
